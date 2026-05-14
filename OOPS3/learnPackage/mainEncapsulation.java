@@ -1,2 +1,4 @@
-package OOPS3.learnPackage;public class mainEncapsulation {
+package OOPS3.learnPackage;
+
+public class mainEncapsulation {
 }

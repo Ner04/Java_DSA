@@ -1,13 +1,17 @@
 package pattern;
-import java.io.*;
+
 public class square {
-    public static void main(){
-        int num =5 ;
-    for(int i =0;i<num;i++){
-        for(int j=0;j<num;j++){
-            System.out.print(" * ");
+    public static void main(String[] args) {
+        
+    
+    int n = 5;
+
+    for(int i =0;i<5;i++){
+        for(int j=0;j<5;j++){
+        System.out.print("*");
         }
         System.out.println();
     }
-    }
+  
+}
 }
